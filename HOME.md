@@ -1,4 +1,4 @@
-<h3></a>BEM-VINDO(A) AO <strong>SHORTLINKS SCAMS</strong> WIKI!</h3>
+<h4></a>BEM-VINDO(A) AO <strong>SHORTLINKS SCAMS</strong> WIKI!</h4>
 <img align="right"
     src="https://avatars.githubusercontent.com/u/31909648?v=4"
     height="200" width="200"
