@@ -18,7 +18,7 @@ Muitos desses anúncios são para manipular a mente humana com a tendência de p
 Seus amigos também podem ser infectados e espalhar vírus pra outras pessoas.
 
 ### Preste atenção na anatomia da URL
-Os golpistas usam domínios semelhante de outros serviços ou empresa, para induzir os usuário ao erro, exemplo: `gooogle.com` com três `o` e afins
+Os golpistas usam domínios semelhante de outros serviços ou empresa, para induzir o usuário ao erro, exemplo: `gooogle.com` com três `o` e afins
 
 ---
 ### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> VÍDEOS QUE INDICO SOBRE SEGURANÇA DIGITAL
