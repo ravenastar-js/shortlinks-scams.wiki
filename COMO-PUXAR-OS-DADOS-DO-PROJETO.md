@@ -1,5 +1,5 @@
 ---
-### Exemplo de como puxar os dados do projeto:
+### Como puxar os dados do projeto ( node.js / javascript ):
 ```javascript
 const axios = require("axios")
 let url = `https://raw.githubusercontent.com/ravenastar-js/shortlinks-scams/main/scams/shortlinks.json`
