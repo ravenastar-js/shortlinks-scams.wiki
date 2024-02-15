@@ -5,16 +5,15 @@
 > OS LINKS SÃO ANALISADOS E ADICIONAMOS MANUALMENTE NESSE PROJETO EVITANDO FALSO POSITIVO, TODOS OS LINKS LISTADOS NA OPÇÃO [shortlinks_scams](/ravenastar-js/shortlinks-scams/tree/main/scams/shortlinks.json) FORAM ENVIADOS POR GOLPISTAS EM SERVIDORES DE DISCORD.
 
 > [!NOTE]
-> Registraremos nesse projeto links encurtados comumente enviados por golpista no Discord, veja o exemplo da imagem abaixo:
-
+> REGISTRAREMOS NESSE PROJETO LINKS ENCURTADOS COMUMENTE ENVIADOS POR GOLPISTA NO DISCORD, VEJA O EXEMPLO DA IMAGEM ABAIXO:
 
 <img src="https://i.imgur.com/8KHcjBx.png" width="950">
 
 > [!IMPORTANT] 
-> **️Não pretendemos remover os links encurtados, mesmo que eles não direcionem mais para um(a) IP/página da web válida, pois são e ainda foram criados para phishing/scam. Se o link encurtado não é mais redirecionado para uma página maliciosa, favor informar para a equipe do projeto no [servidor de suporte](https://discord.gg/PGmfDBSXC7).**
+> **️NÃO PRETENDEMOS REMOVER OS LINKS ENCURTADOS, MESMO QUE ELES NÃO DIRECIONEM MAIS PARA UM(A) IP/PÁGINA DA WEB VÁLIDA, POIS SÃO E AINDA FORAM CRIADOS PARA PHISHING/SCAM. SE O LINK ENCURTADO NÃO É MAIS REDIRECIONADO PARA UMA PÁGINA MALICIOSA, FAVOR INFORMAR PARA A EQUIPE DO PROJETO NO [SERVIDOR DE SUPORTE](https://discord.gg/PGmfDBSXC7).**
 
 > [!TIP]
-> Evidências de que os links encurtados tem/tinha relação com páginas maliciosas será registrada na opção [result_urlscan](/ravenastar-js/shortlinks-scams/tree/main/scams/shortlinks.json) desse projeto a fim de uma possível análise/investigação na veracidade das informações.
+> EVIDÊNCIAS DE QUE OS LINKS ENCURTADOS TEM/TINHA RELAÇÃO COM PÁGINAS MALICIOSAS SERÁ REGISTRADA NA OPÇÃO [RESULT_URLSCAN](/ravenastar-js/shortlinks-scams/tree/main/scams/shortlinks.json) DESSE PROJETO A FIM DE UMA POSSÍVEL ANÁLISE/INVESTIGAÇÃO NA VERACIDADE DAS INFORMAÇÕES.
 
 # SUMÁRIO 
 
