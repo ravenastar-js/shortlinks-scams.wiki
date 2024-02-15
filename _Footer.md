@@ -1,1 +1,1 @@
-[ENTRE NO SERVIDOR DE SUPORTE PARA MAIS INFORMAÇÕES SOBRE O PROJETO]([discord.gg/PGmfDBSXC7](https://discord.gg/PGmfDBSXC7))
+[![Discord Badge](https://img.shields.io/badge/-Discord-57f287?style=flat-square&labelColor=1b1b1b&logo=discord&logoColor=57f287&link=https://discord.gg/PGmfDBSXC7)](https://discord.gg/PGmfDBSXC7)
