@@ -1,7 +1,7 @@
 <img align="right"
-    src="https://i.imgur.com/sm5oISt.png"
+    src="https://i.imgur.com/aRcMo8c.png"
     height="200" width="200"
-    data-canonical-src="https://i.imgur.com/sm5oISt.png">
+    data-canonical-src="https://i.imgur.com/aRcMo8c.png">
 
 # VOCÊ FOI VÍTIMA DE CRIME CIBERNÉTICO OU GOLPE VIRTUAL?
 
