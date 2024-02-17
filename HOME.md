@@ -9,3 +9,4 @@
 <h2>💡 <a href="/ravenastar-js/shortlinks-scams/wiki/DICAS-DE-SEGURANÇA">DICAS DE SEGURANÇA</a></h2>
 <h2>🛡 <a href="/ravenastar-js/shortlinks-scams/wiki/RECUPERE-SUA-CONTA-DO-INSTAGRAM">RECUPERE SUA CONTA DO INSTAGRAM</a></h2>
 <h2>⭐ <a href="/ravenastar-js/shortlinks-scams/wiki/TTS-AUTOMOD">TTS AUTOMOD</a></h2>
+<h2>⚖️ <a href="/ravenastar-js/shortlinks-scams/wiki/dradigitaloficial">VOCÊ FOI VÍTIMA DE CRIMECIBERNÉTICOOU GOLPE VIRTUAL?</a></h2>
