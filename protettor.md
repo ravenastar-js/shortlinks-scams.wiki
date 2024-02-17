@@ -9,4 +9,5 @@
 
 ⭐️ Nayra está à frente de nossa missão de ajudar você a proteger sua identidade, prevenir ataques de fraude e eliminar suas informações pessoais, endereços, dados de contato, processos judiciais e vazamentos da internet.
 
-### [www.protettor.com](https://www.protettor.com)
+- [www.protettor.com](https://www.protettor.com)
+- [www.dradigitaloficial.com.br](https://www.dradigitaloficial.com.br)
