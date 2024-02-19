@@ -44,3 +44,4 @@ Os golpistas usam domínios semelhante de outros serviços ou empresa, para indu
 - [Código Fonte TV](<https://www.youtube.com/@codigofontetv>)
 - [Guga Figueiredo](<https://www.youtube.com/@gugafigueiredo>)
 - [Solyd Offensive Security](<https://www.youtube.com/@solyd>)
+- [Antonio Dias | Segurança Digital](https://www.instagram.com/focoemsec)
