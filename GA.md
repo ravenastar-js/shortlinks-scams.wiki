@@ -1,3 +1,8 @@
+<a href="https://www.youtube.com/channel/UCkfyKm2S5eSurJDt3TATq-A"><img align="right"
+    src="https://i.imgur.com/nnDlbB4.png"
+    height="200" width="200">
+</a>
+
 ### CONHEÇA O GUIA ANÔNIMA
 
 🔑 GA Fundamentos - Aprenda as bases de Segurança da Informação e Hacking ▶ [fundamentos.guiaanonima.com](https://fundamentos.guiaanonima.com)
