@@ -21,4 +21,6 @@ Guia Anônima, um canal que fala sobre Segurança da Informação e Hacking.
 
 📌 ROADMAP EM CYBERSECURITY<br>▶ [roadmap.guiaanonima.com](http://roadmap.guiaanonima.com)
 
+🎧 COMUNIDADE NO DISCORD<br>▶ [discord.guiaanonima.com](http://discord.guiaanonima.com)
+
 💡 [#GuiaAnônima](https://www.youtube.com/hashtag/guiaan%C3%B4nima) [#SegurançaDaInformação](https://www.youtube.com/hashtag/seguran%C3%A7adainforma%C3%A7%C3%A3o) [#PorAfonsoDaSilva](https://www.youtube.com/hashtag/porafonsodasilva)
