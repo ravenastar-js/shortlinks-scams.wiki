@@ -40,7 +40,7 @@ Os golpistas usam domínios semelhante de outros serviços ou empresa, para indu
 - [Gabriel Pato](<https://www.youtube.com/@GabrielPato>)
 - [Bruno Fraga](<https://www.youtube.com/@brunofragax>)
 - [Guia Anônima](<https://youtube.com/@guianonima>)
-- [WILL O PERITO](<https://www.youtube.com/@willoperito>)
+- [WILL O PERITO](https://www.instagram.com/willoperito)
 - [Código Fonte TV](<https://www.youtube.com/@codigofontetv>)
 - [Guga Figueiredo](<https://www.youtube.com/@gugafigueiredo>)
 - [Solyd Offensive Security](<https://www.youtube.com/@solyd>)
