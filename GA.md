@@ -5,6 +5,8 @@
 
 ### CONHEÇA O GUIA ANÔNIMA
 
+Guia Anônima, um canal que fala sobre Segurança da Informação e Hacking.
+
 🔑 GA Fundamentos - Aprenda as bases de Segurança da Informação e Hacking<br>▶ [fundamentos.guiaanonima.com](https://fundamentos.guiaanonima.com)
 
 🔓 TODOS OS NOSSOS LINKS<br>▶ [guiaanonima.com](https://guiaanonima.com)
