@@ -6,7 +6,7 @@
 
 Voce já desconfiou de algum email? 🤔
 
-Se sim, voce pode fazer uma verificação mais avançada e o Google pode fazer isso pra voce de maneira gratuita! 🤝
+Se sim, você pode fazer uma verificação mais avançada e o Google pode fazer isso pra você de maneira gratuita! 🤝
 
 O Google, ao analisar cabeçalhos de e-mails, utiliza informações como registros SPF , DKIM e DMARC (tudo automático). 👨‍💻
 
