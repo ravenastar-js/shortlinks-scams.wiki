@@ -23,4 +23,6 @@ Guia Anônima, um canal que fala sobre Segurança da Informação e Hacking.
 
 🎧 COMUNIDADE NO DISCORD<br>▶ [discord.guiaanonima.com](http://discord.guiaanonima.com)
 
+📖 BLOG DO GA<br>▶ [blog.guiaanonima.com](https://blog.guiaanonima.com/)
+
 💡 [#GuiaAnônima](https://www.youtube.com/hashtag/guiaan%C3%B4nima) [#SegurançaDaInformação](https://www.youtube.com/hashtag/seguran%C3%A7adainforma%C3%A7%C3%A3o) [#PorAfonsoDaSilva](https://www.youtube.com/hashtag/porafonsodasilva)
