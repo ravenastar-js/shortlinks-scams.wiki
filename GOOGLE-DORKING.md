@@ -5,9 +5,7 @@
 </a>
 <br>
 
-# Google dork cheatsheet
-
-## Filtros de pesquisa
+## FILTROS DE PESQUISA RESUMIDA ( Google dork cheatsheet )
 | Filtro         | Descrição                                      | Exemplo                              |
 | :-------------- |:---------------------------------------------------| :------------------------------------|
 | allintext      | Pesquisa ocorrências de todas as palavras-chave fornecidas. | `allintext:"keyword"` |
