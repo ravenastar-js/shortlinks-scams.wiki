@@ -18,3 +18,6 @@
 | allinpostauthor (and also inpostauthor)      | Exclusivo para pesquisa de blogs, este seleciona postagens escritas por indivíduos específicos. | `allinpostauthor:"keyword"` |
 | related      | Liste páginas da web que são “semelhantes” a uma página da web específica. | `related:www.google.com` |
 | cache      | Mostra a versão da página da web que o Google possui em cache. | `cache:www.google.com` |
+
+
+<a  href="https://brunofraga.com/cursos/google-hacking-pro/m1a1-introducao/"><img src="https://i.imgur.com/5nJ2eAo.png" width="550"></a>
