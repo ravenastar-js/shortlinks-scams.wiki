@@ -20,4 +20,6 @@
 | cache      | Mostra a versão da página da web que o Google possui em cache. | `cache:www.google.com` |
 
 
-<a  href="https://brunofraga.com/cursos/google-hacking-pro/m1a1-introducao/"><img src="https://i.imgur.com/5nJ2eAo.png" width="550"></a>
+<a  href="https://brunofraga.com/cursos/google-hacking-pro/m1a1-introducao/"> 
+<img align="right" src="https://i.imgur.com/5nJ2eAo.png" width="550">
+</a>
