@@ -24,4 +24,4 @@
 | related      | Liste páginas da web que são “semelhantes” a uma página da web específica. | `related:www.google.com` |
 | cache      | Mostra a versão da página da web que o Google possui em cache. | `cache:www.google.com` |
 
-- :link: [Google Hacking Database ](https://www.exploit-db.com/google-hacking-database)
+### :link: [Google Hacking Database ](https://www.exploit-db.com/google-hacking-database)
