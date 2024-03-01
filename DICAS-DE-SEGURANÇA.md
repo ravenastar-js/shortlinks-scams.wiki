@@ -6,6 +6,7 @@
 - [Malware & URL Scanner](<https://chromewebstore.google.com/detail/malware-url-scanner/ianpniapgjchiheejeipopldaanbjicd>)
 - <https://trafficlight.bitdefender.com>
 - <https://whois.com/whois>
+- <https://whois.domaintools.com/>
 - <https://www.psafe.com/dfndr-lab/>
 - <https://intelx.io/>
 ### Desconfie de links ou sites
