@@ -20,4 +20,4 @@ const blocklist = require('ravenastar')
 console.log(blocklist.all) 
 ```
 > [!IMPORTANT]  
-> Ao usar `ravenastar` sempre que houver atualização, terá que atualizar para versão mais recente para conseguir usar a base de dados atualizada.
+> Ao usar `ravenastar` sempre que houver atualizações, terá que atualizar para versão mais recente para conseguir usar a base de dados atualizada.
