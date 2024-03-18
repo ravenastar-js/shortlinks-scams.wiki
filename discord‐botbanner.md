@@ -13,7 +13,7 @@
             });
             console.log("Banner atualizado!!!")
         } catch (err) {
-            console.log("Falha ao atualizar o banner:\n"+ err)
+            console.log("Falha ao atualizar o banner:\n" + err)
         }
 ```
 Para mais informações acesse o servidor [Discord Developers (DDevs)](https://discord.com/invite/discord-developers)
