@@ -18,3 +18,5 @@
         }
 ```
 Para mais informações acesse o servidor [Discord Developers (DDevs)](https://discord.com/invite/discord-developers)
+
+![image](https://github.com/ravenastar-js/shortlinks-scams/assets/31909648/44c7a375-dc2e-48cc-af41-0549e3914e64)
