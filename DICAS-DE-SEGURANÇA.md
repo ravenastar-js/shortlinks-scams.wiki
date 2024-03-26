@@ -1,3 +1,23 @@
+
+### ![icon](https://cdn.discordapp.com/emojis/1199841389400293457.png?size=16&quality=lossless) Consegue notar alguma diferença entre esses domínios? 
+
+- 1 ) `amazon.com` 
+- 2 ) `amаzon.com`
+
+![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há uma diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto russo, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário da letra e a máquina consegue descobrir... 
+
+### BINÁRIO DA LETRA `a` 
+- `a - 01100001` Alfabeto português / inglês.
+- `а - 00111111` Alfabeto russo.
+
+![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Sempre verifique os sites usando as ferramentas de [FERRAMENTAS PARA VERIFICAR SITES](#-ferramentas-para-verificar-sites) antes de acessá-los.
+
+### COMPLEMENTARES
+- [Distância Levenshtein](https://pt.wikipedia.org/wiki/Dist%C3%A2ncia_Levenshtein)
+- [IDN homograph attack](https://en.wikipedia.org/wiki/IDN_homograph_attack)
+- [Harry - A Tool for Measuring String Similarity](https://github.com/rieck/harry)
+- <https://onlinetoolscollection.com/tradutor-codigo-binario>
+
 ### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> FERRAMENTAS PARA VERIFICAR SITES
 - <https://urlscan.io>
 - <https://siteconfiavel.com.br>
