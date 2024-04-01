@@ -4,11 +4,11 @@
 - 1 ) `amazon.com` 
 - 2 ) `amаzon.com`
 
-![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há uma diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto russo, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário da letra e a máquina consegue descobrir... 
+![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há uma diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto cirílico, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário da letra e a máquina consegue descobrir... 
 
 ### BINÁRIO DA LETRA `a` 
-- `a - 01100001` Alfabeto português / inglês.
-- `а - 00111111` Alfabeto russo.
+- `a - 01100001` - latino.
+- `а - 00111111` - cirílico.
 
 ![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Sempre verifique os sites usando as ferramentas de [FERRAMENTAS PARA VERIFICAR SITES](#-ferramentas-para-verificar-sites) antes de acessá-los.
 
