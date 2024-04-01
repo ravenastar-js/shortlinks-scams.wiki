@@ -4,7 +4,7 @@
 - 1 ) `amazon.com` 
 - 2 ) `amаzon.com`
 
-![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há uma diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto cirílico, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário da letra e ferramentas online conseguem detectar. 
+![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto cirílico, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário da letra e ferramentas online conseguem detectar. 
 
 ### BINÁRIO DA LETRA `a` 
 - `a - 01100001` - latino.
