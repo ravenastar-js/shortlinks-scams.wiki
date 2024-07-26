@@ -6,4 +6,4 @@
 <h2>🕵️ <a href="/ravenastar-js/shortlinks-scams/wiki/GA">CONHEÇA O GUIA ANÔNIMA</a></h2>
 <h2>🛡 <a href="/ravenastar-js/shortlinks-scams/wiki/RECUPERE-SUA-CONTA-DO-INSTAGRAM">RECUPERE SUA CONTA DO INSTAGRAM</a></h2>
 <h2>🔎 <a href="/ravenastar-js/shortlinks-scams/wiki/CHECK-EMAIL">VERIFIQUE SE O EMAIL É VERDADEIRO OU NÃO</a></h2>
-<h2>⚖️ <a href="/ravenastar-js/shortlinks-scams/wiki/protettor">VOCÊ FOI VÍTIMA DE CRIMECIBERNÉTICO OU GOLPE VIRTUAL?</a></h2>
+<h2>⚖️ <a href="/ravenastar-js/shortlinks-scams/wiki/dradigital">VOCÊ FOI VÍTIMA DE CRIMECIBERNÉTICO OU GOLPE VIRTUAL?</a></h2>
