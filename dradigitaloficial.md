@@ -4,15 +4,11 @@
 
 ⭐️ Nayra está à frente de nossa missão de ajudar você a proteger sua identidade, prevenir ataques de fraude e eliminar suas informações pessoais, endereços, dados de contato, processos judiciais e vazamentos da internet.
 
-🌎 Vivemos em uma era digital onde a privacidade se tornou um bem precioso - e frequentemente violado.
+🌎 Vivemos em uma era digital onde a privacidade se tornou um bem precioso e frequentemente violado.
 
 👁️ A vigilância onipresente coleta incessantemente nossas informações pessoais, lucrando à custa de nossa exposição e colocando-nos em risco de perseguições e crimes.
 
 📊 Eles sabem cada movimento nosso, transformando nossas vidas em páginas abertas para quem estiver disposto a pagar.
-
-🎩 Mas estamos aqui para desafiar e mudar essa narrativa.
-
-💡 **Somos uma solução objetiva: um serviço dedicado a devolver a você o controle de seus dados.**
 
 🧭 Nossa missão é blindar sua identidade, prevenir fraudes, e eliminar suas informações pessoais, endereço, dados de contato, históricos judiciais e quaisquer vazamentos da internet.
 
