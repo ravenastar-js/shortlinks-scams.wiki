@@ -17,4 +17,4 @@
 <hr>
 <h3>🔎 <a href="/ravenastar-js/shortlinks-scams/wiki/CHECK-EMAIL">VERIFIQUE SE O EMAIL É VERDADEIRO OU NÃO</a></h3>
 <hr>
-<h3>⚖️ <a href="/ravenastar-js/shortlinks-scams/wiki/protettor">VOCÊ FOI VÍTIMA DE CRIMECIBERNÉTICO OU GOLPE VIRTUAL?</a></h3>
+<h3>⚖️ <a href="/ravenastar-js/shortlinks-scams/wiki/dradigital">VOCÊ FOI VÍTIMA DE CRIMECIBERNÉTICO OU GOLPE VIRTUAL?</a></h3>
