@@ -1,6 +1,6 @@
 ### VOCÊ FOI VÍTIMA DE CRIME CIBERNÉTICO OU GOLPE VIRTUAL?
 
-💼 Conheça a Líder por Trás da Missão Protettor: Nayra Figueiredo, Advogada criminalista com especialização em Crimes Cibernéticos e Direito Digital.
+💼 Nayra Figueiredo, Advogada criminalista com especialização em Crimes Cibernéticos e Direito Digital.
 
 ⭐️ Nayra está à frente de nossa missão de ajudar você a proteger sua identidade, prevenir ataques de fraude e eliminar suas informações pessoais, endereços, dados de contato, processos judiciais e vazamentos da internet.
 
