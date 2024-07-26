@@ -1,8 +1,3 @@
-<img align="right"
-    src="https://i.imgur.com/aRcMo8c.png"
-    height="200" width="200"
-    data-canonical-src="https://www.protettor.com">
-
 ### VOCÊ FOI VÍTIMA DE CRIME CIBERNÉTICO OU GOLPE VIRTUAL?
 
 💼 Conheça a Líder por Trás da Missão Protettor: Nayra Figueiredo, Advogada criminalista com especialização em Crimes Cibernéticos e Direito Digital.
@@ -24,8 +19,7 @@
 🔒 Sua privacidade é inestimável e é nosso compromisso ajudá-lo a protegê-la. 
 Junte-se a nós nessa jornada para um futuro onde sua privacidade é respeitada e assegurada.
 
-[#Protettor](https://www.instagram.com/explore/tags/protettor/) [#Privacidade](https://www.instagram.com/explore/tags/privacidade/)
 
 > Crime Cibernético - Golpe Virtual - Recuperação de Conta Hackeada - Recuperação de Conta Desativada - Ação Judicial Plataforma Meta - Golpe do Pix, Golpe do Boleto Falso - Pornô de Vingança - Sextorsão - Estupro Virtual - Golpe do Leilão - Clonagem de Cartão de Crédito - Clonagem de Whatsapp - Golpe da Portabilidade - Golpe do RMC - Remoção de Conteúdo Íntimos (fotos, vídeos e áudios) - Vazamento de Dados Pessoais - Crime Contra a Honra (calúnia, injúria e difamação) - Ameaça - Ação de Dano Moral e Material por Vazamento de Conversas Particulares (via direct, SMS, Whatsapp, Messenger, X e Telegram) - Investigação de Perfil Falso.
 
-### [www.protettor.com](https://www.protettor.com) • [www.dradigitaloficial.com.br](https://www.dradigitaloficial.com.br) • [instagram.com/protettor.br](https://www.instagram.com/protettor.br/)
+### [www.dradigitaloficial.com.br](https://www.dradigitaloficial.com.br) • [instagram.com/dra.digital_](https://www.instagram.com/dra.digital_)
