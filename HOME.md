@@ -9,6 +9,8 @@
 <hr>
 <h3>⭐ <a href="/ravenastar-js/shortlinks-scams/wiki/TTS-AUTOMOD">TTS AUTOMOD</a></h3>
 <hr>
+<h3>🚫 <a href="/ravenastar-js/shortlinks-scams/wiki/BLOCK-HIPERLINKS">REGEX PARA BLOQUEAR HIPERLINKS</a></h3>
+<hr>
 <h3>💡 <a href="/ravenastar-js/shortlinks-scams/wiki/DICAS-DE-SEGURANÇA">DICAS DE SEGURANÇA</a></h3>
 <hr>
 <h3>🕵️ <a href="/ravenastar-js/shortlinks-scams/wiki/GA">CONHEÇA O GUIA ANÔNIMA</a></h3>
