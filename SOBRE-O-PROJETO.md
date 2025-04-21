@@ -15,21 +15,21 @@
 > [!TIP]
 > EVIDÊNCIAS DE QUE OS LINKS ENCURTADOS TEM/TINHA RELAÇÃO COM PÁGINAS MALICIOSAS SERÁ REGISTRADA NA OPÇÃO REPORT DE [**SHORTLINKS_SCAMS**](/ravenastar-js/shortlinks-scams/tree/main/scams/shortlinks.json) DESSE PROJETO A FIM DE UMA POSSÍVEL ANÁLISE/INVESTIGAÇÃO NA VERACIDADE DAS INFORMAÇÕES.
 
-# SUMÁRIO 
+# SUMÁRIO
 
 ### `shortlinks_scams`
-- Links encurtados phishing/scam enviados por golpistas no Discord com evidências e o motivio/descrição.
+- Links encurtados usados em ataques de phishing/scam no Discord, acompanhados de evidências e descrição.
 
 ### `regex_block_domain_shortlinks`
-- Lista de links encurtados populares que os golpistas usam pra burlar o sistema de detecção de phishing/scam do Discord, contém domínio de links encurtados com boa reputação ( empresas conhecias ) e reputação desconhecia.
+- Lista de domínios de encurtadores de links populares utilizados por golpistas para burlar os sistemas de detecção do Discord.
+- Inclui tanto serviços com boa reputação (de empresas conhecidas) quanto serviços de origem desconhecida.
 
-> golpistas também usam encurtadores de links de empresas conhecidas com boa reputação para aplicar golpes.
+> **Observação:** Golpistas frequentemente abusam de encurtadores de links de empresas conhecidas e com boa reputação para aplicar golpes.
 
 ### `regex_block_hyperlink`
-- Golpistas no Discord frequentemente utilizam hiperlinks no formato `[texto](link)` para enganar usuários.
-- Este regex foi desenvolvido para bloquear esse tipo de formatação de hiperlinks.
-- Para implementação no AutoMod do Discord, consulte o exemplo na WIKI:  
+- Bloqueia o formato Markdown `[texto](link)` utilizado por golpistas para enganar usuários.
+- Para implementação no AutoMod do Discord, consulte o guia na WIKI:  
   [BLOCK HIPERLINKS](https://github.com/ravenastar-js/shortlinks-scams/wiki/BLOCK-HIPERLINKS)
 
 ### `keywords_scams`
-- Palavras-chave usadas no spam de mensagens dos golpistas quando vão enviar os golpes.
+- Compilação de palavras-chave encontradas em mensagens de spam associadas a golpes no Discord.
