@@ -29,17 +29,8 @@
 - <https://whois.domaintools.com/>
 - <https://www.psafe.com/dfndr-lab/>
 - <https://intelx.io/>
-### Desconfie de links ou sites
-Sempre é bom verificar o site e o link o qual acessa, pois muitos deles podem ser phishimg/scam e fazer com que informe dados ao criminoso, use vários procedimentos de verificação antes de acessar algo.
 
-### Desconfie de anúncios sensacionalista
-Muitos desses anúncios são para manipular a mente humana com a tendência de pensar pelo lado emocional do que racional, desconfiem desses tipos de anúncios e sempre verifique se o anúncio é verdadeiro indo no site oficial da empresa do anúncio.
-
-### Desconfiem dos links/arquivos que os amigos mandam
-Seus amigos também podem ser infectados e espalhar vírus pra outras pessoas.
-
-### Preste atenção na anatomia da URL
-Os golpistas usam domínios semelhante de outros serviços ou empresa, para induzir o usuário ao erro, exemplo: `gooogle.com` com três `o` e afins
+### <img src="https://cdn.discordapp.com/emojis/1225320407654203505.png" width="18"> [Lista de Segurança Digital](https://ravenlabs.pages.dev/lista)
 
 ---
 ### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> VÍDEOS QUE INDICO SOBRE SEGURANÇA DIGITAL
