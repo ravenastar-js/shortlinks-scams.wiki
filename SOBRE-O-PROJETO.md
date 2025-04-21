@@ -17,10 +17,10 @@
 
 # SUMÁRIO 
 
-### shortlinks_scams
+### `shortlinks_scams`
 - Links encurtados phishing/scam enviados por golpistas no Discord com evidências e o motivio/descrição.
 
-### regex_block_domain_shortlinks
+### `regex_block_domain_shortlinks`
 - Lista de links encurtados populares que os golpistas usam pra burlar o sistema de detecção de phishing/scam do Discord, contém domínio de links encurtados com boa reputação ( empresas conhecias ) e reputação desconhecia.
 
 > golpistas também usam encurtadores de links de empresas conhecidas com boa reputação para aplicar golpes.
@@ -31,5 +31,5 @@
 - Para implementação no AutoMod do Discord, consulte o exemplo na WIKI:  
   [BLOCK HIPERLINKS](https://github.com/ravenastar-js/shortlinks-scams/wiki/BLOCK-HIPERLINKS)
 
-### keywords_scams
+### `keywords_scams`
 - Palavras-chave usadas no spam de mensagens dos golpistas quando vão enviar os golpes.
