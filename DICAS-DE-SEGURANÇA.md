@@ -30,7 +30,7 @@
 - <https://www.psafe.com/dfndr-lab/>
 - <https://intelx.io/>
 
-### <img src="https://cdn.discordapp.com/emojis/1225320407654203505.png" width="18"> [Lista de Segurança Digital](https://ravenlabs.pages.dev/lista)
+## <img src="https://cdn.discordapp.com/emojis/1225320407654203505.png" width="18"> [Lista de Segurança Digital](https://ravenlabs.pages.dev/lista)
 
 ---
 ### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> VÍDEOS QUE INDICO SOBRE SEGURANÇA DIGITAL
