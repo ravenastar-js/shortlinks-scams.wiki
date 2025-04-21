@@ -1,6 +1,7 @@
 ## ![icon](https://cdn.discordapp.com/emojis/1199841389400293457.png?size=16&quality=lossless) Muitos golpistas no Discord usam hiperlinks ( `[texto](link)` ) para enganar usuários, o Regex abaixo tem o objetivo de bloquear hiperlinks,  basta usar no AutoMod do Discord... 
 
 ### ![icon](https://cdn.discordapp.com/emojis/1199841947980939324.png?size=16&quality=lossless)  REGEX PARA BLOQUEAR HIPERLINKS
+> usar no AutoMod do Discord
 ```
 \[([^\]]+)\]\((https?:\/\/[^\)]+)\)
 ```
