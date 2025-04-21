@@ -18,7 +18,7 @@
 - [Harry - A Tool for Measuring String Similarity](https://github.com/rieck/harry)
 - <https://onlinetoolscollection.com/tradutor-codigo-binario>
 
-### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> FERRAMENTAS PARA VERIFICAR SITES
+### <img src="https://cdn.discordapp.com/emojis/1364005380547543062.png" width="18"> FERRAMENTAS PARA VERIFICAR SITES
 - <https://urlscan.io>
 - <https://siteconfiavel.com.br>
 - <https://opentip.kaspersky.com>
