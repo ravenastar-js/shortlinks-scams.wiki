@@ -25,5 +25,11 @@
 
 > golpistas também usam encurtadores de links de empresas conhecidas com boa reputação para aplicar golpes.
 
+### `regex_block_hyperlink`
+- Golpistas no Discord frequentemente utilizam hiperlinks no formato `[texto](link)` para enganar usuários.
+- Este regex foi desenvolvido para bloquear esse tipo de formatação de hiperlinks.
+- Para implementação no AutoMod do Discord, consulte o exemplo na WIKI:  
+  [BLOCK HIPERLINKS](https://github.com/ravenastar-js/shortlinks-scams/wiki/BLOCK-HIPERLINKS)
+
 ### keywords_scams
 - Palavras-chave usadas no spam de mensagens dos golpistas quando vão enviar os golpes.
