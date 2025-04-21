@@ -6,13 +6,13 @@
 
 ![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Por mais que eles sejam idênticos, há diferença entre eles. O segundo `a` do domínio `2 )` pertence ao alfabeto cirílico, por mais que para nós humanos ao olho nu não haja diferença, há diferença no código binário e ferramentas online conseguem detectar. 
 
-### BINÁRIO DA LETRA `a` 
+### ![icon](https://cdn.discordapp.com/emojis/1199841389400293457.png?size=16&quality=lossless) BINÁRIO DA LETRA `a` 
 - `a - 01100001` - latino.
 - `а - 00111111` - cirílico.
 
 ![icon](https://cdn.discordapp.com/emojis/1219926021751701514.png?size=16&quality=lossless) Sempre verifique os sites usando as ferramentas de [FERRAMENTAS PARA VERIFICAR SITES](#-ferramentas-para-verificar-sites) antes de acessá-los.
 
-### COMPLEMENTARES
+### ![icon](https://cdn.discordapp.com/emojis/1199841947980939324.png?size=16&quality=lossless) COMPLEMENTARES
 - [Distância Levenshtein](https://pt.wikipedia.org/wiki/Dist%C3%A2ncia_Levenshtein)
 - [IDN homograph attack](https://en.wikipedia.org/wiki/IDN_homograph_attack)
 - [Harry - A Tool for Measuring String Similarity](https://github.com/rieck/harry)
