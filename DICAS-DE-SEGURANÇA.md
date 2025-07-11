@@ -18,7 +18,7 @@
 - [Harry - A Tool for Measuring String Similarity](https://github.com/rieck/harry)
 - <https://onlinetoolscollection.com/tradutor-codigo-binario>
 
-### <img src="https://cdn.discordapp.com/emojis/1364005380547543062.png" width="18"> FERRAMENTAS PARA VERIFICAR SITES
+### <img src="https://cdn.discordapp.com/emojis/1364005380547543062.png" width="18"> [FERRAMENTAS PARA VERIFICAR SITES](https://secguide.pages.dev/ferramentas)
 - <https://urlscan.io>
 - <https://siteconfiavel.com.br>
 - <https://opentip.kaspersky.com>
@@ -33,7 +33,7 @@
 ### <img src="https://cdn.discordapp.com/emojis/1225320407654203505.png" width="18"> [Lista de Segurança Digital](https://ravenlabs.pages.dev/lista)
 
 ---
-### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> VÍDEOS QUE INDICO SOBRE SEGURANÇA DIGITAL
+### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> [VÍDEOS QUE INDICO SOBRE SEGURANÇA DIGITAL](https://secguide.pages.dev/protect)
 - [Fabio Akita - Sua Segurança é uma DROGA | Gerenciadores de Senhas, 2FA, Encriptação](<https://youtu.be/s7ldn31OEFc>)
 - [Fabio Assolini - Fraud Day 2020 | Fábio Assolini (Kaspersky): Caçada pró-ativa às ciberameaças do e-commerce](<https://youtu.be/GkunWTgUJ44>)
 - [ Nerds de Negócios - ESSE GOLPE ESTA PEGANDO TODO MUNDO (como evitar fraudes na internet)](<https://youtu.be/o_58OVexCAc>)
@@ -42,7 +42,7 @@
 - [Baboo - Ativadores de Windows A FUNDO](<https://youtu.be/esu55Q74NU0>)
 
 ---
-### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> CANAIS SOBRE TECNOLOGIA E SEGURANÇA DIGITAL QUE RECOMENDO
+### <img src="https://cdn.discordapp.com/emojis/1199841389400293457.png" width="18"> [CANAIS SOBRE TECNOLOGIA E SEGURANÇA DIGITAL QUE RECOMENDO](https://secguide.pages.dev/protect)
 - [Baboo](<https://www.youtube.com/@baboo>)
 - [Fabio Akita](<https://www.youtube.com/@Akitando>)
 - [CyberNews](<https://www.youtube.com/@cybernews>)
