@@ -39,9 +39,6 @@
 - [ Nerds de Negócios - ESSE GOLPE ESTA PEGANDO TODO MUNDO (como evitar fraudes na internet)](<https://youtu.be/o_58OVexCAc>)
 - [Código Fonte TV - 2FA (Two Factor Authentication - Autenticação de Dois Fatores) // Dicionário do Programador](<https://youtu.be/s9gXjaatFNM>)
 - [Gabriel Pato - Caso Zangado: Analisei o vírus por trás dos canais hackeados - Golpe usa o nome do Cyberpunk 2077?](<https://youtu.be/F1FSmHBSl7g>)
-- [Bruno Fraga - NÃO USE VPN para Privacidade](<https://youtu.be/mdmLKq3IT8k>)
-- [Bruno Fraga - SEU E-MAIL É SEGURO? Descubra a Verdade!](<https://youtu.be/0gHMEzsY3c8>)
-- [Bruno Fraga - Sua SENHA VAZOU? Descubra COMO SE PROTEGER](<https://youtu.be/lu7Oxlszhug>)
 - [Baboo - Ativadores de Windows A FUNDO](<https://youtu.be/esu55Q74NU0>)
 
 ---
@@ -50,7 +47,6 @@
 - [Fabio Akita](<https://www.youtube.com/@Akitando>)
 - [CyberNews](<https://www.youtube.com/@cybernews>)
 - [Gabriel Pato](<https://www.youtube.com/@GabrielPato>)
-- [Bruno Fraga](<https://www.youtube.com/@brunofragax>)
 - [Guia Anônima](<https://youtube.com/@guianonima>)
 - [WILL O PERITO](https://www.instagram.com/willoperito)
 - [Código Fonte TV](<https://www.youtube.com/@codigofontetv>)
