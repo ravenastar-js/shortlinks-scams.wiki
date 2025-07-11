@@ -1,10 +1,3 @@
-<br>
-<p align="center">
-<a  href="https://brunofraga.com/cursos/google-hacking-pro/m1a1-introducao/"> 
-<img align="center" src="https://i.imgur.com/gVPyJGZ.png" width="550">
-</a>
-<br>
-
 ## FILTROS DE PESQUISA RESUMIDA ( DORKS )
 | Filtro         | Descrição                                      | Exemplo                              |
 | :-------------- |:---------------------------------------------------| :------------------------------------|
